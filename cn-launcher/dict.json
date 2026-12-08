@@ -3085,14 +3085,6 @@
       "zh": "列："
     },
     {
-      "en": "Without / with LoRA",
-      "zh": "不含 / 含 LoRA"
-    },
-    {
-      "en": "Every epoch",
-      "zh": "每个轮次"
-    },
-    {
       "en": "all",
       "zh": "全部"
     },
